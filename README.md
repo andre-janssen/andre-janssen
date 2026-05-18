@@ -4,7 +4,7 @@
 
 ### Data & BI Analyst · Operations & Supply Chain · Hamburg, Germany
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-André_Janßen-0077B5?style=flat-square&logo=linkedin&logoColor=white)](www.linkedin.com/in/andrejanssen-analytics)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-André_Janßen-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/andrejanssen-analytics/)
 [![Email](https://img.shields.io/badge/Email-Andre__Janssen@gmx.de-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:Andre_Janssen@gmx.de)
 [![Location](https://img.shields.io/badge/Location-Hamburg,_Germany-2D9CDB?style=flat-square&logo=google-maps&logoColor=white)]()
 
