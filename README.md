@@ -1,12 +1,12 @@
 <div align="center">
 
-# Hi, I'm André 👋
+# Hi, I'm André
 
 ### Data & BI Analyst · Operations & Supply Chain · Hamburg, Germany
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-André_Janßen-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/andrejanssen-analytics/)
 [![Email](https://img.shields.io/badge/Email-Andre__Janssen@gmx.de-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:Andre_Janssen@gmx.de)
-[![Location](https://img.shields.io/badge/Location-Hamburg,_Germany-2D9CDB?style=flat-square&logo=google-maps&logoColor=white)]()
+![Location](https://img.shields.io/badge/Location-Hamburg,_Germany-2D9CDB?style=flat-square&logo=google-maps&logoColor=white)
 
 </div>
 
@@ -82,7 +82,7 @@ In 2026, I completed a full-time **Data Science & Analytics programme** (DSI Edu
 | Company | Role | Domain |
 |---|---|---|
 | Lufthansa Technik Logistik Services | Project Manager Logistics | Aerospace MRO |
-| GEA Tuchenhagen (GEA Group AG) | Project Manager Production & Supply Chain | Industrial Manufacturing |
+| GEA Group AG | Project Manager Production & Supply Chain | Industrial Manufacturing |
 | WP Bakery Group | Head of Project Coordination | Food Processing Equipment |
 | DMG MORI | Project Manager, Global Key Account Management | Machine Tools |
 
@@ -95,6 +95,6 @@ I'm currently looking for **Data Analyst / Business Intelligence Analyst** roles
 
 If you're working on something interesting in industrial analytics or operations data, I'd love to talk.
 
-[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/andrejanssen-analytics)
+[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/andrejanssen-analytics/)
 
 ---
