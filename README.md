@@ -59,7 +59,11 @@ In 2026, I completed a full-time **Data Science & Analytics programme** (DSI Edu
 
 ## 📦 Projects
 
-> 🔧 *Capstone project in progress — actively building my portfolio through Q2–Q3 2026*
+**[Olympic Athlete Analytics](https://github.com/andre-janssen/olympic-athlete-analytics)**  
+End-to-end data pipeline & analysis of 165k+ Olympic athlete records (1960–2016). PostgreSQL star-schema warehouse, Python/pandas ETL, and insights on peak performance age and career transitions.
+
+**[European Airport Performance Analyzer](https://github.com/sdemmler/airport-performance-analyzer)**  
+Collaborative project analyzing airport performance metrics.
 
 ---
 
