@@ -93,6 +93,13 @@ Collaborative project analyzing airport performance metrics.
 
 ---
 
+## Other Projects
+
+**[Pico Garden](https://github.com/andre-janssen/pico-garden)**  
+Automated plant watering system (Raspberry Pi Pico)
+
+---
+
 ## 📫 Let's Connect
 
 I'm currently looking for **Data Analyst / Business Intelligence Analyst** roles in **Hamburg** (or fully remote) — ideally in Logistics or Operations.
